@@ -1,4 +1,3 @@
-
 import importlib
 
 def check_package(name):
@@ -35,9 +34,9 @@ if __name__ == "__main__":
         data = np.random.randn(1000)
         df = pd.DataFrame(data, columns=["values"])
 
-        df.plot(kind="hist")
+        df.plot()
 
-        plt.savefig("matrix_analysis.png")
+        plt.pyplot.savefig("matrix_analysis.png")
 
         print("Analysis complete!")
         print("Results saved to: matrix_analysis.png")

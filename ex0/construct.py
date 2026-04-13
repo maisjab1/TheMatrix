@@ -6,10 +6,12 @@ if __name__ == "__main__":
         vir = True
     else:
         vir = False
-    print(f"MATRIX STATUS: {"Welcome to the construct" if vir else "You’re"
-                            "still plugged in"}\n")
+    print("MATRIX STATUS:"
+          f"{'Welcome to the construct' if vir else 'You’re still plugged in'}"
+          "\n")
     print(f"Current Python: {sys.executable}")
-    print(f"virtual Environment: {os.path.basename(sys.prefix) if vir else "None Detected"}")
+    print("virtual Environment:"
+          f"{os.path.basename(sys.prefix) if vir else 'None Detected'}")
     if not vir:
         print("\nWARNING: You’re in the global environment!\nThe machines can"
               "see everything you install.")

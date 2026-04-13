@@ -1,4 +1,6 @@
+
 import importlib
+
 
 def check_package(name):
     try:
@@ -6,6 +8,7 @@ def check_package(name):
         return module, True
     except Exception:
         return None, False
+
 
 if __name__ == "__main__":
     print("LOADING STATUS: Loading programs...")
@@ -36,8 +39,7 @@ if __name__ == "__main__":
 
         df.plot()
 
-        plt.pyplot.savefig("matrix_analysis.png")
+        plt.savefig("matrix_analysis.png")
 
         print("Analysis complete!")
         print("Results saved to: matrix_analysis.png")
-
